@@ -1,32 +1,31 @@
-# GreenScope Riyadh 🌳
+# Bithra (بذرة) 🌱
 
-**An AI-Based Decision Support Platform for Monitoring and Prioritizing Urban Vegetation Enhancement in Riyadh**
+*An AI-Based Decision Support Platform for Monitoring and Prioritizing Urban Vegetation Enhancement in Riyadh*
 
-IS 498 Graduation Project · Project No. 15 · Department of Information Systems · CCIS · King Saud University · Fall 2026–27 (1448H)
+IS 498 Graduation Project · Team 15 · Section 34153 · Track A (System/Product Development)
+Department of Information Systems · CCIS · King Saud University · First Semester 1448 H (2026–2027)
 
+| | |
 |---|---|
-| Supervisor | Dr. Abdulaziz Almaslukh |
-| Team | **بذرة (Bathra)** |
-| Members | Bandar Alshahrani (@bandar345) · Faisal (@FaisalMym) · Mohammed Alkahtani (@Mohammedk05) |
+| Advisor | Dr. Abdulaziz Almaslukh |
+| Members | Mohammed Alkahtani (@Mohammedk05) · Faisal Almohsen (@FaisalMym) · Bandar Alshahrani (@bandar345) |
 
-## What the platform does
-1. Measures vegetation cover per Riyadh neighbourhood from satellite imagery (Sentinel-2 / Dynamic World).
-2. Combines vegetation, population density (WorldPop) and land-surface temperature (Landsat) into a weighted priority score.
-3. Estimates the cooling impact of added vegetation with a machine-learning model.
-4. Tracks change over successive snapshots against Green Riyadh targets.
+## What Bithra will do
+1. Measure vegetation in each Riyadh neighbourhood from satellite images (Dynamic World), checked against hand-labelled points.
+2. Rank neighbourhoods by need for greening from vegetation, land surface temperature (Landsat) and population (WorldPop), with weights that every user can see.
+3. Estimate how much added vegetation could cool a neighbourhood, with a regression model learned from Riyadh's neighbourhoods.
+4. Compare each neighbourhood's vegetation in 2019 and the latest complete year.
+
+Planning analysts use a full dashboard; residents see every neighbourhood without signing in.
+
+## Status
+- *IS 498 (this semester):* problem, users, requirements, full system design and a clickable prototype. See the report in docs/.
+- *IS 499 (next semester):* building and testing Bithra in four sprints.
 
 ## Repository structure
+```text
+docs/       Report, proposal and project documents
+research/   Literature and data-source notes
+data/       Small samples only (large data is not committed)
+ai-log/     Record of AI tool use (Handbook 9.3, AI Use Declaration)
 ```
-docs/        Proposal, report chapters, meeting log, risks, Gantt
-design/      Diagrams (use case, ERD, architecture), UI mockups
-research/    Literature table, data-source table, interview needs (no names)
-ai-log/      AI usage disclosure log (Handbook §9.3 / Appendix B)
-notebooks/   Earth Engine & analysis notebooks
-src/         Platform source code
-data/        Small samples only — large data is NOT committed (see data/README.md)
-```
-
-## How we work
-See [CONTRIBUTING.md](CONTRIBUTING.md) — every task is an Issue, every change goes through a branch and a Pull Request.
-
-.
