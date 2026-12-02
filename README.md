@@ -4,7 +4,6 @@
 
 IS 498 Graduation Project · Project No. 15 · Department of Information Systems · CCIS · King Saud University · Fall 2026–27 (1448H)
 
-| | |
 |---|---|
 | Supervisor | Dr. Abdulaziz Almaslukh |
 | Team | **بذرة (Bathra)** |
